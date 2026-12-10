@@ -60,6 +60,8 @@ Modelo de otimização para o gerenciamento energético de microrredes inteligen
 | Classe 3 | Baixa | Residencial e rural | 1,1 |
 
 ## Estudos de Caso e Resultados
+<img width="811" height="378" alt="image" src="https://github.com/user-attachments/assets/78ef353c-1f88-4af2-b3aa-044e41b4880b" />
+
 Comparação da demanda média atendida em contingência (modo isolado):
 
 | Cenário | Microrrede 1 (C1 / C2 / C3) | Microrrede 2 (C1 / C2 / C3) |
