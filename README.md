@@ -69,16 +69,19 @@ Comparação da demanda média atendida em contingência (modo isolado):
 | **Caso 1 — SGM (Individual)** | 100,00% / 96,91% / 56,91% | 100,00% / 93,04% / 45,64% |
 | **Caso 2 — SGMM (Colaborativo)** | 100,00% / 99,26% / 82,95% | 100,00% / 94,61% / 63,37% |
 
+<img width="840" height="413" alt="image" src="https://github.com/user-attachments/assets/ec177639-941c-466d-abea-dccdeb183002" />
+
+<img width="840" height="421" alt="image" src="https://github.com/user-attachments/assets/b6a83db1-3ed4-4151-ad95-f13f153cb21e" />
+
+<img width="854" height="405" alt="image" src="https://github.com/user-attachments/assets/26c98032-fb47-4c60-ab03-a047f5da4121" />
+
 A operação colaborativa (SGMM) manteve 100% de atendimento às cargas críticas (Classe 1) e elevou de forma expressiva o atendimento às Classes 2 e 3, aumentando a resiliência do sistema.
+
 
 ## Trabalhos Futuros Apontados
 - Inclusão de novas microrredes para ampliar a flexibilidade operativa.
 - Incorporação de novas fontes de geração.
 - Desenvolvimento de módulos de controle inteligente distribuído mais aderentes a *Smart Grids*.
 
-## Estrutura Sugerida do Repositório
-- `docs/Apresentacao_TCC_Magda.pdf` — Apresentação da defesa
-- `src/` — Códigos/scripts de simulação e PSO (se disponíveis)
-- `results/` — Tabelas e gráficos comparativos (Caso 1 vs. Caso 2)
-- `README.md`
+
 
