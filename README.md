@@ -73,7 +73,7 @@ Comparação da demanda média atendida em contingência (modo isolado):
 
 <img width="840" height="421" alt="image" src="https://github.com/user-attachments/assets/b6a83db1-3ed4-4151-ad95-f13f153cb21e" />
 
-<img width="854" height="405" alt="image" src="https://github.com/user-attachments/assets/26c98032-fb47-4c60-ab03-a047f5da4121" />
+<img width="843" height="404" alt="image" src="https://github.com/user-attachments/assets/a7b2bb5c-dbe5-4e40-9fb0-abbea23cf032" />
 
 A operação colaborativa (SGMM) manteve 100% de atendimento às cargas críticas (Classe 1) e elevou de forma expressiva o atendimento às Classes 2 e 3, aumentando a resiliência do sistema.
 
